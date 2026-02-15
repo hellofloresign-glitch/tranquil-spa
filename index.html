@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tranquil Komodo Spa & Balinese Massage - Outcall Home Service</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">TRANQUIL KOMODO SPA</div>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#package" onclick="toggleMenu()">Package</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <img src="assets/img/Balinese.webp" alt="Spa Ambience" class="hero-img">
+        <div class="hero-overlay">
+           <img src="assets/img/logo.png" alt="Logo" style="width: 150px; height: auto; display: block; margin: 0 auto 15px;">
+            <h1>Tranquil Komodo Spa & Balinese Massage</h1>
+            <h2>Outcall Home Service</h2>
+            <a href="#package" class="btn-main">View Menu</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Our Essence</h2>
+            <div class="about-flex">
+                <div class="about-img-container">
+                    <img src="assets/img/Tranquil.png" alt="Massage Room" class="about-img">
+                </div>
+                <div class="about-text">
+                    <p>Tranquil Komodo Spa & Balinese Massage invites you to experience the harmony of Komodo’s natural beauty and the healing art of Balinese tradition.
+Enjoy authentic massage treatments and the warm hospitality of Flores — designed to relax your body, calm your mind, and refresh your spirit.
+Whether at our peaceful spa or through our on-call service to your hotel, villa, or home, we bring tropical serenity to you.
+</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="package">
+        <div class="container">
+            <h2 class="section-title">Wellness Packages</h2>
+            <div class="package-grid">
+                <div class="package-card">
+                    <img src="assets/img/Balinese.webp" alt="Balinese Massage">
+                    <div class="card-body">
+                        <h3>Balinese Massage</h3>
+                        <p>A relaxing full-body massage designed to relieve tension and improve circulation.</p>
+                        <p><b>Price</b></p>
+                        <span class="price">60 Minute: IDR 200K | 90 Minute: IDR 250K</span>
+                        <button class="btn-wa" onclick="bookingWA('Balinese Massage')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/helaing massage.jpg" alt="healing">
+                    <div class="card-body">
+                        <h3>Healing Massage</h3>
+                        <p>Feet, Body, Hand, Head & Face Treatment.</p>
+                        <p><b>Price</b></p>
+                        <span class="price">60 Minute: IDR 250K | 90 Minute: 300K</span>
+                        <button class="btn-wa" onclick="bookingWA('Healing Massage')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/foot&hand.jpg" alt="Foot Reflexology">
+                    <div class="card-body">
+                        <h3>Reflexology</h3>
+                        <p>Pressure-point on your feet & hand to restorethe now of energy.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 150K</span>
+                        <button class="btn-wa" onclick="bookingWA('Reflexology')">Booking Now</button>
+                    </div>
+                </div>
+                 <div class="package-card">
+                    <img src="assets/img/facefh.jpg" alt="Foot Reflexology">
+                    <div class="card-body">
+                        <h3>Reflexology</h3>
+                        <p>Pressure-point on your feet, hand & Face Treatment to restorethe now of energy.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">90 Minute: IDR 200K</span>
+                        <button class="btn-wa" onclick="bookingWA('Reflexology')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/scrub.webp" alt="Srub">
+                    <div class="card-body">
+                        <h3>Balinese Massage & Scrub</h3>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 250K | 90 Minute: IDR 300K</span>
+                        <button class="btn-wa" onclick="bookingWA('Balinese Massage & Srub')">Booking Now</button>
+                    </div>
+                </div>
+                 <div class="package-card">
+                    <img src="assets/img/stone.webp" alt="Stone">
+                    <div class="card-body">
+                        <h3>Stone Massage</h3>
+                        <p>Warm stones melt away muscle tension, improve blood flow, and promote a profound sense of calm and balance.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 350K | 90 Minute: IDR 400K</span>
+                        <button class="btn-wa" onclick="bookingWA('Stone Massage')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/Face.webp" alt="Face">
+                    <div class="card-body">
+                        <h3>Face acupressre</h3>
+                        <p>Gentle facial pressure-point therapy that improves circulation, lifts tired skin, and promotes natural radiance.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">30 Minute: IDR 100K | 60 Minute: IDR 150KK</span>
+                        <button class="btn-wa" onclick="bookingWA('Face Acupressre')">Booking Now</button>
+                    </div>
+                </div>
+                  <div class="package-card">
+                    <img src="assets/img/head massage.jpg" alt="Head">
+                    <div class="card-body">
+                        <h3>Head Massage</h3>
+                        <p>Deep relaxation reduces stress, headaches, and muscle tension as well as improving mood and lowering blood pressure.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">30 Minute: IDR 100K | 60 Minute: IDR 150KK</span>
+                        <button class="btn-wa" onclick="bookingWA('Head Massage')">Booking Now</button>
+                    </div>
+                </div>
+                 <div class="package-card">
+                    <img src="assets/img/Lomi-lomi.webp" alt="Lomi-lomi">
+                    <div class="card-body">
+                        <h3>Lomi-Lomi Massage</h3>
+                        <p>A Hawaiian style technique using rhythmic,flowing strokes to release tension and encourage emotional and physical healing.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 250K | 90 Minute: IDR 300K</span>
+                        <button class="btn-wa" onclick="bookingWA('Lomi - Lomi Massage')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/Thai Massage.webp" alt="Thai Massage">
+                    <div class="card-body">
+                        <h3>Thai Massage</h3>
+                        <p>Combines acupressure and stretching to improve flexibility,increase energy,and bring deep relaxation to your body.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 250K | 90 Minute: IDR 300K</span>
+                        <button class="btn-wa" onclick="bookingWA('Thai Massage')">Booking Now</button>
+                    </div>
+                </div>
+                 <div class="package-card">
+                    <img src="assets/img/lymphatic.webp" alt="Lymphatic">
+                    <div class="card-body">
+                        <h3>Lymphatic Drainage</h3>
+                        <p>Gentle, rhythmic movements that detoxify the body, reduce swelling, and enhance the immune system’s performance.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 350K | 90 Minute: IDR 400K</span>
+                        <button class="btn-wa" onclick="bookingWA('Lymphatic Drainage')">Booking Now</button>
+                    </div>
+                </div>
+                 <div class="package-card">
+                    <img src="assets/img/spot.webp" alt="Spot">
+                    <div class="card-body">
+                        <h3>Spot Massage</h3>
+                        <p>Focused therapy for specific problem areas, relieving stiffness and muscle knots effectively and comfortably.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 350K | 90 Minute: IDR 400K</span>
+                        <button class="btn-wa" onclick="bookingWA('Spot Massage')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/pregnancy.webp" alt="Pregnancy">
+                    <div class="card-body">
+                        <h3>Pregnancy Massage</h3>
+                        <p>Designed to ease pregnancy discomfort, reduce swelling, and promote relaxation for both mother and baby.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 250K | 90 Minute: IDR 300K</span>
+                        <button class="btn-wa" onclick="bookingWA('Pregnancy Massage')">Booking Now</button>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <img src="assets/img/baby-massage-28100350.webp" alt="Baby Massage">
+                    <div class="card-body">
+                        <h3>Baby Massage</h3>
+                        <p>Soft, nurturing strokes to help your baby sleep better, relax, and strengthen bonding moments.</p>
+                        <p><b>Price</b></p>
+                    <span class="price">60 Minute: IDR 200K | 90 Minute: IDR 300K</span>
+                        <button class="btn-wa" onclick="bookingWA('Baby Massage')">Booking Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-flex">
+                <form id="contact-form">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5" placeholder="Write Your Message..." required></textarea>
+                    <button type="submit" class="btn-main">Send Message on WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Tranquil Komodo Spa & Balinese Massage. Labuan Bajo, NTT.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
